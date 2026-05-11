@@ -1,0 +1,34 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Testing
+coverage
+
+# Production
+dist
+
+# Misc
+.DS_Store
+*.pem
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+*.swn
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# PALVI Task - Exclusions requested by user
+task.pdf
+task (1).pdf
+GUION_VIDEO.md
+PROJECT_REPORT.md
+src/data/metrics.json
+metrics.json
